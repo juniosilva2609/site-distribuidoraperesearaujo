@@ -6,7 +6,15 @@
   <atom:link href="https://distribuidoraperesearaujo.com.br/novidades/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Licitações, reforma tributária e notícias da DPA, com link para a fonte oficial.</description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:00:00 -0300</lastBuildDate>
+  <item>
+    <title>Ambiente Beta da CBS fecha em 14/12 para preparar a operação oficial em 2027</title>
+    <link>https://distribuidoraperesearaujo.com.br/novidades/#ambiente-beta-cbs-fecha-para-producao-2027</link>
+    <guid isPermaLink="false">dpa-novidade-ambiente-beta-cbs-fecha-para-producao-2027</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 -0300</pubDate>
+    <category>Reforma Tributária</category>
+    <description>A Receita Federal informou que o Ambiente de Produção Beta da CBS, usado desde janeiro de 2026 para testes, será fechado a partir de 14 de dezembro de 2026. O fechamento serve para limpar as bases de dados e reconstruir as estruturas que serão usadas na operação oficial dos sistemas no início de 2027. O ambiente de Produção Restrita (Piloto) continua disponível para testes, assim como o simulador, os recursos de pagamento e as APIs de integração. Os documentos fiscais continuam sendo recebidos normalmente, mas as empresas só voltarão a ver as atualizações desse ambiente depois da virada do ano. Fonte: Receita Federal — https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao</description>
+  </item>
   <item>
     <title>Regulamento da CBS e do IBS ganha ajustes para dar mais segurança às empresas</title>
     <link>https://distribuidoraperesearaujo.com.br/novidades/#decreto-13194-regulamento-cbs-ibs</link>
