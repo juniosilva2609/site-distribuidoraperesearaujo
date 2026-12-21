@@ -20,7 +20,44 @@
   document.querySelectorAll("[data-anos]").forEach(function (el) { el.textContent = anos; });
   document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = hoje.getFullYear(); });
 
+  /* Aviso de boas festas e recesso: de 21/12/2026 a 03/01/2027 (Brasília). Abre uma vez por chegada ao site
+     (não reabre ao navegar entre as páginas) e não grava nada no aparelho do visitante. */
+  function avisoRecesso() {
+    if (!(hoje >= new Date(2026, 11, 21) && hoje < new Date(2027, 0, 4))) return;
+    var forcar = /[?&]aviso=1/.test(location.search), ref = document.referrer || "";
+    if (!forcar && ref.indexOf(location.protocol + "//" + location.host + "/") === 0) return;
+    var texto = "Feliz Natal, boas festas e um excelente Ano Novo! Recesso de fim de ano: atendemos até quarta-feira, 23/12, e retornamos na segunda-feira, 04/01.";
+    var d = document.createElement("div");
+    d.className = "aviso-festas";
+    d.setAttribute("role", "dialog");
+    d.setAttribute("aria-modal", "true");
+    d.setAttribute("aria-label", "Boas festas e recesso de fim de ano");
+    d.innerHTML = '<div class="aviso-caixa"><button type="button" class="aviso-fechar" aria-label="Fechar aviso">' +
+      '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>' +
+      '<img src="/assets/img/recesso/recesso-2026.webp" srcset="/assets/img/recesso/recesso-2026-720.webp 720w, /assets/img/recesso/recesso-2026.webp 1080w" sizes="(max-width:520px) 92vw, 460px" width="1080" height="1350" alt=""></div>';
+    d.querySelector("img").alt = texto;
+    var antes = document.activeElement, btn = d.querySelector(".aviso-fechar");
+    function fechar() {
+      document.removeEventListener("keydown", tecla, true);
+      doc.classList.remove("aviso-aberto");
+      if (d.parentNode) d.parentNode.removeChild(d);
+      if (antes && antes.focus && antes !== document.body) antes.focus();
+    }
+    function tecla(e) {
+      if (e.key === "Escape") { e.stopPropagation(); fechar(); }
+      else if (e.key === "Tab") { e.preventDefault(); btn.focus(); }
+    }
+    btn.addEventListener("click", fechar);
+    d.addEventListener("click", function (e) { if (e.target === d) fechar(); });
+    document.addEventListener("keydown", tecla, true);
+    document.body.appendChild(d);
+    doc.classList.add("aviso-aberto");
+    btn.focus();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    avisoRecesso();
+
     /* Menu mobile */
     var hamb = document.querySelector(".hamb");
     if (hamb) {

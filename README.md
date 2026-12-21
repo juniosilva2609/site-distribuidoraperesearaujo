@@ -22,6 +22,12 @@ post "DPA completa 12 anos" e `og.jpg` comemorativa. Em 01/02/2027 tudo volta ao
 troca visual na hora exata e o workflow `.github/workflows/atualizar-site.yml` (diário, 00:07) regera o site
 e troca a `og.jpg`. Para testar: `DPA_HOJE=2027-01-10 python3 build.py` (depois rode `python3 build.py` de novo).
 
+### Aviso de boas festas e recesso (21/12/2026 a 03/01/2027)
+Janela com a imagem `assets/img/recesso/recesso-2026.webp` e botão X, aberta pelo `avisoRecesso()` do
+`assets/js/site.js` quando o visitante chega ao site (não reabre ao navegar entre as páginas; fecha no X, no Esc ou
+clicando fora). Some sozinha em 04/01/2027 e não grava nada no navegador. Para ver em qualquer página: `?aviso=1`.
+Para o próximo recesso: trocar a imagem, o texto alternativo e as duas datas na função.
+
 ## Consultoria e gestão em licitações (`/consultoria/`)
 
 Serviço para empresas (não para órgãos). Conteúdo em `_src/pages/consultoria.html`; no `build.py` ficam as etapas
