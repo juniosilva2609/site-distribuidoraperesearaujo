@@ -54,11 +54,11 @@ sem confirmação do Júnio.
 - O formulário de contato tem o aviso de privacidade junto aos botões; ao criar novo ponto de coleta de dados, repita
   o aviso com link para a política.
 
-## Área restrita (ERP)
+## Sistema interno (ERP)
 
-O link "Área restrita" do rodapé e o atalho `/sistema/` (gerado pelo `build.py`, `noindex`) apenas levam à tela de
-entrar do ERP em `sistema.distribuidoraperesearaujo.com.br` (`ERP_URL` no `build.py`). **Nunca** colocar formulário de
-login, senha ou o ERP em `<iframe>` neste site: a senha só pode ser digitada no endereço do próprio sistema.
+Por segurança (decisão do Júnio, 21/12/2026), o site **não tem** link, atalho (`/sistema/`), formulário de login nem
+`<iframe>` que leve ao sistema interno. O acesso da equipe é feito digitando o endereço do sistema direto no navegador.
+Não volte a incluir esse link.
 
 ## Como ver localmente
 
