@@ -1,5 +1,15 @@
 [
   {
+    "id": "ato-conjunto-15-prazo-pagamento-cbs-ibs-2027",
+    "data": "2026-12-16",
+    "categoria": "Reforma Tributária",
+    "titulo": "CBS e IBS de janeiro a outubro de 2027 terão prazo maior para pagamento",
+    "resumo": "A Receita Federal e o Comitê Gestor do IBS publicaram o Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026, que cria um regime de transição para o pagamento da CBS e do IBS de janeiro a outubro de 2027. Nesse período, a empresa paga um valor estimado até o último dia útil do mês seguinte e tem mais tempo para quitar o saldo definitivo. Quem pagar o saldo integral até o último dia útil do mês seguinte não precisa calcular nem recolher o valor estimado. O ato trata apenas de prazos e procedimentos de pagamento, sem mudar alíquotas ou regras de cálculo.",
+    "fonte": "Receita Federal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+    "tag": "Ato Conjunto RFB/CGIBS nº 15/2026"
+  },
+  {
     "id": "ambiente-beta-cbs-fecha-para-producao-2027",
     "data": "2026-12-11",
     "categoria": "Reforma Tributária",
